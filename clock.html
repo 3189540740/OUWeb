@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人介绍 | 主页</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa fa-user-circle"></i>
+                <span id="nav-name">个人主页</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#hero">首页</a>
+                <a href="#about">关于我</a>
+                <a href="#contact">联系方式</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="clock.html?admin=login" class="btn btn-outline">
+                    <i class="fa fa-cog"></i> 管理后台
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容 -->
+    <main>
+        <!-- 英雄区域 -->
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <img src="https://picsum.photos/200/200?random=1" alt="个人头像" class="profile-pic fade-in" id="profile-pic">
+                    
+                    <h1 class="slide-up" style="animation-delay: 0.2s" id="hero-name">张明</h1>
+                    <h2 class="slide-up" style="animation-delay: 0.4s" id="hero-title">前端开发工程师</h2>
+                    
+                    <p class="slide-up" style="animation-delay: 0.6s" id="hero-bio">
+                        热爱编程与设计的前端开发者，致力于创建优雅且高效的用户体验。擅长JavaScript、React和Vue等前端技术栈。
+                    </p>
+                    
+                    <div class="social-links slide-up" style="animation-delay: 0.8s">
+                        <a href="#" class="social-link" id="github-link" target="_blank" aria-label="GitHub">
+                            <i class="fa fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" id="douyin-link" target="_blank" aria-label="抖音">
+                            <i class="fa fa-music"></i>
+                        </a>
+                        <a href="#" class="social-link" id="weixin-link" aria-label="微信">
+                            <i class="fa fa-weixin"></i>
+                        </a>
+                        <a href="#" class="social-link" id="linkedin-link" target="_blank" aria-label="LinkedIn">
+                            <i class="fa fa-linkedin"></i>
+                        </a>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary slide-up" style="animation-delay: 1s">
+                        <i class="fa fa-envelope"></i> 联系我
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于我 -->
+        <section id="about">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2>关于我</h2>
+                    <p>了解我的个人经历、技能和兴趣爱好</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-image fade-in">
+                        <img src="https://picsum.photos/600/800?random=2" alt="个人照片" id="about-image">
+                    </div>
+                    
+                    <div class="about-details">
+                        <h3 class="slide-up">我是谁？</h3>
+                        <p class="slide-up" style="animation-delay: 0.1s" id="about-description">
+                            我是一名拥有5年前端开发经验的工程师，毕业于计算机科学专业。热衷于创建既美观又实用的Web应用，专注于用户体验和代码质量。
+                        </p>
+                        <p class="slide-up" style="animation-delay: 0.2s">
+                            我的职业生涯始于一家初创公司，在那里我学会了快速迭代和解决复杂问题。之后，我加入了一家大型科技公司，负责开发和维护核心产品的前端部分。
+                        </p>
+                        
+                        <div class="info-grid slide-up" style="animation-delay: 0.3s">
+                            <div class="info-item">
+                                <i class="fa fa-calendar"></i>
+                                <span id="birthdate">1990年5月15日</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa fa-map-marker"></i>
+                                <span id="location">北京市海淀区</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa fa-graduation-cap"></i>
+                                <span id="education">计算机科学学士</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa fa-language"></i>
+                                <span id="languages">中文(母语)，英语(流利)</span>
+                            </div>
+                        </div>
+                        
+                        <a href="#" class="btn btn-primary slide-up" style="animation-delay: 0.4s" id="resume-link">
+                            <i class="fa fa-download"></i> 下载简历
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-title fade-in">
+                    <h2>联系方式</h2>
+                    <p>无论您有项目合作、工作机会还是技术交流，都欢迎随时联系我</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-card contact-form fade-in">
+                        <h3>发送消息</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">您的姓名</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="请输入您的姓名" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-email">您的邮箱</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="请输入您的邮箱" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-message">消息内容</label>
+                                <textarea id="contact-message" class="form-control" placeholder="请输入您的消息内容" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fa fa-paper-plane"></i> 发送消息
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="contact-card contact-info fade-in" style="animation-delay: 0.2s">
+                        <h3>联系信息</h3>
+                        
+                        <div class="contact-info-list">
+                            <div class="contact-info-item">
+                                <i class="fa fa-envelope"></i>
+                                <div>
+                                    <h4>邮箱</h4>
+                                    <p id="contact-email-text">zhangming@example.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <i class="fa fa-phone"></i>
+                                <div>
+                                    <h4>电话</h4>
+                                    <p id="contact-phone">138-1234-5678</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <i class="fa fa-map-marker"></i>
+                                <div>
+                                    <h4>地址</h4>
+                                    <p id="contact-address">北京市海淀区中关村大街1号</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-link" id="contact-github" target="_blank" aria-label="GitHub">
+                                <i class="fa fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link" id="contact-douyin" target="_blank" aria-label="抖音">
+                                <i class="fa fa-music"></i>
+                            </a>
+                            <a href="#" class="social-link" id="contact-weixin" aria-label="微信">
+                                <i class="fa fa-weixin"></i>
+                            </a>
+                            <a href="#" class="social-link" id="contact-linkedin" target="_blank" aria-label="LinkedIn">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo" id="footer-logo">
+                    <i class="fa fa-user-circle"></i>
+                    <span id="footer-name">张明</span>
+                </a>
+                
+                <div class="footer-links">
+                    <a href="#hero">首页</a>
+                    <a href="#about">关于我</a>
+                    <a href="#contact">联系方式</a>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#" id="footer-github" target="_blank" aria-label="GitHub"><i class="fa fa-github"></i></a>
+                    <a href="#" id="footer-douyin" target="_blank" aria-label="抖音"><i class="fa fa-music"></i></a>
+                    <a href="#" id="footer-weixin" aria-label="微信"><i class="fa fa-weixin"></i></a>
+                    <a href="#" id="footer-linkedin" target="_blank" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                </div>
+                
+                <div class="footer-bottom" id="footer-copyright">
+                    © 2023 张明. 保留所有权利.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 通知组件 -->
+    <div id="notification" class="notification">
+        <i class="fa fa-check"></i>
+        <span id="notification-text"></span>
+    </div>
+
+    <script>
+        // 检查是否是管理员页面
+        const urlParams = new URLSearchParams(window.location.search);
+        const isLoginPage = urlParams.has('admin') && urlParams.get('admin') === 'login';
+        const isAdminPage = urlParams.has('admin') && urlParams.get('admin') === 'dashboard';
+        
+        // 从本地存储加载数据
+        function loadProfileData() {
+            const defaultData = {
+                fullName: "张明",
+                title: "前端开发工程师",
+                bio: "热爱编程与设计的前端开发者，致力于创建优雅且高效的用户体验。擅长JavaScript、React和Vue等前端技术栈。",
+                profileImage: "https://picsum.photos/200/200?random=1",
+                aboutImage: "https://picsum.photos/600/800?random=2",
+                aboutDescription: "我是一名拥有5年前端开发经验的工程师，毕业于计算机科学专业。热衷于创建既美观又实用的Web应用，专注于用户体验和代码质量。",
+                birthdate: "1990年5月15日",
+                location: "北京市海淀区",
+                education: "计算机科学学士",
+                languages: "中文(母语)，英语(流利)",
+                resumeLink: "#",
+                email: "zhangming@example.com",
+                phone: "138-1234-5678",
+                address: "北京市海淀区中关村大街1号",
+                github: "https://github.com/",
+                douyin: "https://www.douyin.com/",
+                weixin: "#",
+                linkedin: "https://linkedin.com/",
+                copyright: "© 2023 张明. 保留所有权利."
+            };
+            
+            const savedData = localStorage.getItem('profileData');
+            return savedData ? JSON.parse(savedData) : defaultData;
+        }
+        
+        // 更新页面数据
+        function updatePageWithData(data) {
+            // 更新英雄区域
+            document.getElementById('hero-name').textContent = data.fullName;
+            document.getElementById('hero-title').textContent = data.title;
+            document.getElementById('hero-bio').textContent = data.bio;
+            document.getElementById('profile-pic').src = data.profileImage;
+            
+            // 更新导航
+            document.getElementById('nav-name').textContent = data.fullName;
+            
+            // 更新关于我区域
+            document.getElementById('about-image').src = data.aboutImage;
+            document.getElementById('about-description').textContent = data.aboutDescription;
+            document.getElementById('birthdate').textContent = data.birthdate;
+            document.getElementById('location').textContent = data.location;
+            document.getElementById('education').textContent = data.education;
+            document.getElementById('languages').textContent = data.languages;
+            document.getElementById('resume-link').href = data.resumeLink;
+            
+            // 更新联系方式
+            document.getElementById('contact-email-text').textContent = data.email;
+            document.getElementById('contact-phone').textContent = data.phone;
+            document.getElementById('contact-address').textContent = data.address;
+            
+            // 更新社交链接
+            const socialLinks = [
+                { id: 'github-link', href: data.github },
+                { id: 'douyin-link', href: data.douyin },
+                { id: 'weixin-link', href: data.weixin },
+                { id: 'linkedin-link', href: data.linkedin },
+                { id: 'contact-github', href: data.github },
+                { id: 'contact-douyin', href: data.douyin },
+                { id: 'contact-weixin', href: data.weixin },
+                { id: 'contact-linkedin', href: data.linkedin },
+                { id: 'footer-github', href: data.github },
+                { id: 'footer-douyin', href: data.douyin },
+                { id: 'footer-weixin', href: data.weixin },
+                { id: 'footer-linkedin', href: data.linkedin }
+            ];
+            
+            socialLinks.forEach(link => {
+                const element = document.getElementById(link.id);
+                if (element) element.href = link.href;
+            });
+            
+            // 更新页脚
+            document.getElementById('footer-name').textContent = data.fullName;
+            document.getElementById('footer-copyright').textContent = data.copyright;
+        }
+        
+        // 显示通知
+        function showNotification(message, isError = false) {
+            const notification = document.getElementById('notification');
+            const notificationText = document.getElementById('notification-text');
+            
+            notificationText.textContent = message;
+            notification.className = 'notification';
+            notification.classList.add(isError ? 'error' : 'success');
+            notification.classList.add('show');
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+        
+        // 登录验证
+        function validateLogin(username, password) {
+            // 预设的登录凭据
+            const validUsername = '3189540740';
+            const validPassword = 'ouyu20218888';
+            
+            return username === validUsername && password === validPassword;
+        }
+        
+        // 生成登录页面
+        function renderLoginPage() {
+            document.body.innerHTML = `
+                <div class="login-container">
+                    <div class="login-card scale-in">
+                        <div class="login-header">
+                            <h2>管理员登录</h2>
+                            <p>请输入您的账号和密码</p>
+                        </div>
+                        
+                        <form id="login-form" class="login-form">
+                            <div class="form-group">
+                                <label for="username">账号</label>
+                                <input type="text" id="username" class="form-control" placeholder="请输入账号" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="password">密码</label>
+                                <input type="password" id="password" class="form-control" placeholder="请输入密码" required>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fa fa-sign-in"></i> 登录
+                            </button>
+                        </form>
+                        
+                        <div class="login-footer">
+                            <a href="clock.html">返回个人主页</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="notification" class="notification">
+                    <i class="fa fa-check"></i>
+                    <span id="notification-text"></span>
+                </div>
+            `;
+            
+            // 登录表单提交
+            document.getElementById('login-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const username = document.getElementById('username').value;
+                const password = document.getElementById('password').value;
+                
+                if (validateLogin(username, password)) {
+                    // 登录成功，设置会话
+                    localStorage.setItem('isLoggedIn', 'true');
+                    window.location.href = 'clock.html?admin=dashboard';
+                } else {
+                    showNotification('账号或密码错误，请重试', true);
+                }
+            });
+        }
+        
+        // 生成管理员页面
+        function renderAdminPage() {
+            // 检查登录状态
+            if (localStorage.getItem('isLoggedIn') !== 'true') {
+                window.location.href = 'clock.html?admin=login';
+                return;
+            }
+            
+            const data = loadProfileData();
+            
+            document.body.innerHTML = `
+                <nav id="navbar">
+                    <div class="container nav-container">
+                        <a href="clock.html" class="logo">
+                            <i class="fa fa-arrow-left"></i>
+                            <span>返回主页</span>
+                        </a>
+                        
+                        <div class="nav-actions">
+                            <button id="logout-btn" class="btn btn-outline">
+                                <i class="fa fa-sign-out"></i> 退出登录
+                            </button>
+                        </div>
+                    </div>
+                </nav>
+                
+                <div class="admin-container">
+                    <div class="admin-header">
+                        <h1>个人信息管理</h1>
+                        <div class="admin-actions">
+                            <button id="save-all" class="btn btn-primary">
+                                <i class="fa fa-save"></i> 保存所有更改
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="admin-card">
+                        <div class="tabs">
+                            <div class="tab active" data-tab="basic-info">基本信息</div>
+                            <div class="tab" data-tab="about-info">关于我</div>
+                            <div class="tab" data-tab="contact-info">联系方式</div>
+                            <div class="tab" data-tab="social-links">社交链接</div>
+                        </div>
+                        
+                        <form id="admin-form">
+                            <!-- 基本信息 -->
+                            <div class="tab-content active" id="basic-info">
+                                <div class="form-grid">
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="fullName">姓名</label>
+                                            <input type="text" id="fullName" class="form-control" value="${data.fullName}" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="title">职位/头衔</label>
+                                            <input type="text" id="title" class="form-control" value="${data.title}" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="bio">个人简介（短）</label>
+                                            <textarea id="bio" class="form-control" rows="3" required>${data.bio}</textarea>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label>个人头像</label>
+                                            <img src="${data.profileImage}" alt="头像预览" class="avatar-preview" id="profileImagePreview">
+                                            <input type="text" id="profileImage" class="form-control" value="${data.profileImage}" required>
+                                            <button type="button" id="updateProfileImage" class="btn btn-outline mt-2">
+                                                <i class="fa fa-refresh"></i> 更新头像预览
+                                            </button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="copyright">版权信息</label>
+                                            <input type="text" id="copyright" class="form-control" value="${data.copyright}" required>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 关于我信息 -->
+                            <div class="tab-content" id="about-info">
+                                <div class="form-grid">
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="aboutDescription">个人简介（详细）</label>
+                                            <textarea id="aboutDescription" class="form-control" rows="5" required>${data.aboutDescription}</textarea>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label>个人照片</label>
+                                            <img src="${data.aboutImage}" alt="照片预览" style="max-width: 300px; border-radius: 8px;" id="aboutImagePreview">
+                                            <input type="text" id="aboutImage" class="form-control" value="${data.aboutImage}" required>
+                                            <button type="button" id="updateAboutImage" class="btn btn-outline mt-2">
+                                                <i class="fa fa-refresh"></i> 更新照片预览
+                                            </button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="birthdate">出生日期</label>
+                                            <input type="text" id="birthdate" class="form-control" value="${data.birthdate}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="location">所在地</label>
+                                            <input type="text" id="location" class="form-control" value="${data.location}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="education">学历</label>
+                                            <input type="text" id="education" class="form-control" value="${data.education}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div>
+                                        <div class="form-group">
+                                            <label for="languages">语言能力</label>
+                                            <input type="text" id="languages" class="form-control" value="${data.languages}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="resumeLink">简历下载链接</label>
+                                            <input type="url" id="resumeLink" class="form-control" value="${data.resumeLink}">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 联系方式 -->
+                            <div class="tab-content" id="contact-info">
+                                <div class="form-grid">
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="email">邮箱</label>
+                                            <input type="email" id="email" class="form-control" value="${data.email}" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="phone">电话</label>
+                                            <input type="tel" id="phone" class="form-control" value="${data.phone}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="address">地址</label>
+                                            <input type="text" id="address" class="form-control" value="${data.address}">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- 社交链接 -->
+                            <div class="tab-content" id="social-links">
+                                <div class="form-grid">
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="github">GitHub 链接</label>
+                                            <input type="url" id="github" class="form-control" value="${data.github}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="douyin">抖音链接</label>
+                                            <input type="url" id="douyin" class="form-control" value="${data.douyin}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="weixin">微信链接/二维码</label>
+                                            <input type="url" id="weixin" class="form-control" value="${data.weixin}">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="full-width">
+                                        <div class="form-group">
+                                            <label for="linkedin">LinkedIn 链接</label>
+                                            <input type="url" id="linkedin" class="form-control" value="${data.linkedin}">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" id="reset-btn" class="btn btn-outline">
+                                    <i class="fa fa-refresh"></i> 重置
+                                </button>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fa fa-save"></i> 保存更改
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <div id="notification" class="notification">
+                    <i class="fa fa-check"></i>
+                    <span id="notification-text"></span>
+                </div>
+            `;
+            
+            // 标签页切换
+            const tabs = document.querySelectorAll('.tab');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    
+                    // 更新标签状态
+                    tabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // 更新内容区域
+                    const tabContents = document.querySelectorAll('.tab-content');
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // 更新头像预览
+            document.getElementById('updateProfileImage').addEventListener('click', function() {
+                const imageUrl = document.getElementById('profileImage').value;
+                if (imageUrl) {
+                    document.getElementById('profileImagePreview').src = imageUrl;
+                    showNotification('头像预览已更新');
+                } else {
+                    showNotification('请输入有效的图片URL', true);
+                }
+            });
+            
+            // 更新个人照片预览
+            document.getElementById('updateAboutImage').addEventListener('click', function() {
+                const imageUrl = document.getElementById('aboutImage').value;
+                if (imageUrl) {
+                    document.getElementById('aboutImagePreview').src = imageUrl;
+                    showNotification('个人照片预览已更新');
+                } else {
+                    showNotification('请输入有效的图片URL', true);
+                }
+            });
+            
+            // 表单提交
+            document.getElementById('admin-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                saveAdminData();
+            });
+            
+            // 保存所有更改
+            document.getElementById('save-all').addEventListener('click', saveAdminData);
+            
+            // 重置表单
+            document.getElementById('reset-btn').addEventListener('click', function() {
+                if (confirm('确定要重置所有更改吗？未保存的数据将会丢失。')) {
+                    renderAdminPage(); // 重新加载页面以重置表单
+                }
+            });
+            
+            // 退出登录
+            document.getElementById('logout-btn').addEventListener('click', function() {
+                if (confirm('确定要退出登录吗？')) {
+                    localStorage.removeItem('isLoggedIn');
+                    window.location.href = 'clock.html?admin=login';
+                }
+            });
+        }
+        
+        // 保存管理员数据
+        function saveAdminData() {
+            const formData = {
+                fullName: document.getElementById('fullName').value,
+                title: document.getElementById('title').value,
+                bio: document.getElementById('bio').value,
+                profileImage: document.getElementById('profileImage').value,
+                aboutImage: document.getElementById('aboutImage').value,
+                aboutDescription: document.getElementById('aboutDescription').value,
+                birthdate: document.getElementById('birthdate').value,
+                location: document.getElementById('location').value,
+                education: document.getElementById('education').value,
+                languages: document.getElementById('languages').value,
+                resumeLink: document.getElementById('resumeLink').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                address: document.getElementById('address').value,
+                github: document.getElementById('github').value,
+                douyin: document.getElementById('douyin').value,
+                weixin: document.getElementById('weixin').value,
+                linkedin: document.getElementById('linkedin').value,
+                copyright: document.getElementById('copyright').value
+            };
+            
+            try {
+                localStorage.setItem('profileData', JSON.stringify(formData));
+                showNotification('信息已成功保存');
+            } catch (error) {
+                showNotification('保存失败: ' + error.message, true);
+            }
+        }
+        
+        // 处理联系表单提交
+        function handleContactForm() {
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // 模拟表单提交
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = '<i class="fa fa-spinner fa-spin"></i> 发送中...';
+                    
+                    setTimeout(() => {
+                        // 重置表单
+                        contactForm.reset();
+                        
+                        // 恢复按钮状态
+                        submitBtn.disabled = false;
+                        submitBtn.innerHTML = '<i class="fa fa-check"></i> 发送成功';
+                        
+                        // 显示通知
+                        showNotification('您的消息已成功发送，我会尽快回复您！');
+                        
+                        // 恢复按钮文本
+                        setTimeout(() => {
+                            submitBtn.innerHTML = originalText;
+                        }, 2000);
+                    }, 1500);
+                });
+            }
+        }
+        
+        // 导航栏滚动效果
+        function setupNavbarScroll() {
+            const navbar = document.getElementById('navbar');
+            if (navbar) {
+                window.addEventListener('scroll', function() {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('shadow-md');
+                        navbar.classList.add('py-2');
+                        navbar.classList.remove('py-4');
+                    } else {
+                        navbar.classList.remove('shadow-md');
+                        navbar.classList.remove('py-2');
+                        navbar.classList.add('py-4');
+                    }
+                });
+            }
+        }
+        
+        // 平滑滚动
+        function setupSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+        
+        // 页面加载完成后初始化
+        document.addEventListener('DOMContentLoaded', function() {
+            if (isLoginPage) {
+                renderLoginPage();
+            } else if (isAdminPage) {
+                renderAdminPage();
+            } else {
+                // 加载并更新页面数据
+                const data = loadProfileData();
+                updatePageWithData(data);
+                
+                // 设置导航栏滚动效果
+                setupNavbarScroll();
+                
+                // 设置平滑滚动
+                setupSmoothScroll();
+                
+                // 处理联系表单
+                handleContactForm();
+                
+                // 为元素添加动画
+                const animateOnScroll = () => {
+                    const elements = document.querySelectorAll('.section-title, .about-image, .about-details h3, .about-details p, .info-grid, .contact-card');
+                    
+                    elements.forEach(element => {
+                        const elementPosition = element.getBoundingClientRect().top;
+                        const windowHeight = window.innerHeight;
+                        
+                        if (elementPosition < windowHeight - 100) {
+                            if (!element.classList.contains('fade-in') && !element.classList.contains('slide-up')) {
+                                element.classList.add('fade-in');
+                            }
+                        }
+                    });
+                };
+                
+                // 初始检查
+                animateOnScroll();
+                window.addEventListener('scroll', animateOnScroll);
+            }
+        });
+    </script>
+</body>
+</html>
